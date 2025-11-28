@@ -1,0 +1,59 @@
+{
+    "expo": {
+        "name": "Yuka Clone",
+        "slug": "yuka-clone",
+        "version": "1.0.0",
+        "orientation": "portrait",
+        "icon": "./assets/icon.png",
+        "userInterfaceStyle": "automatic",
+        "splash": {
+            "image": "./assets/splash.png",
+            "resizeMode": "contain",
+            "backgroundColor": "#ffffff"
+        },
+        "assetBundlePatterns": [
+            "**/*"
+        ],
+        "ios": {
+            "supportsTablet": true,
+            "bundleIdentifier": "com.example.yukaclone",
+            "infoPlist": {
+                "NSCameraUsageDescription": "This app uses the camera to scan product barcodes."
+            }
+        },
+        "android": {
+            "adaptiveIcon": {
+                "foregroundImage": "./assets/adaptive-icon.png",
+                "backgroundColor": "#ffffff"
+            },
+            "package": "com.example.yukaclone",
+            "permissions": [
+                "CAMERA",
+                "android.permission.CAMERA",
+                "android.permission.RECORD_AUDIO"
+            ]
+        },
+        "web": {
+            "favicon": "./assets/favicon.png"
+        },
+        "updates": {
+            "url": "https://u.expo.dev/4bf47e5a-9abb-40d7-affa-9cb57e801c55"
+        },
+        "runtimeVersion": {
+            "policy": "appVersion"
+        },
+        "plugins": [
+            [
+                "expo-camera",
+                {
+                    "cameraPermission": "Allow $(PRODUCT_NAME) to access your camera to scan barcodes."
+                }
+            ]
+        ],
+        "extra": {
+            "eas": {
+                "projectId": "4bf47e5a-9abb-40d7-affa-9cb57e801c55"
+            }
+        }
+    }
+}
